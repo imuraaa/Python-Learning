@@ -122,10 +122,11 @@ print(p)
 # h = []
 # put the items of g into h in reversed order without using reverse()
 
-g = [1,2,3,4,5] # 0,1,2,3,4 = -5, -4, -3 ,-2 ,-1
+g = [1,2,3,4,5] # 0,1,2,3,4 = -5,-4,-3,-2,-1
 h = []
 
-for index in range(-1, 1 - len(g), -1):
-    print(index)
-
-# -ve index
+for item in g:
+    if item not in h:
+        h.extend([item])
+for index in range(-1, -len(h)-1, -1):
+    print(h[index])
