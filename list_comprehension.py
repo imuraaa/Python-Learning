@@ -68,7 +68,8 @@ print(newList4)
 f6 = [-1,2,-3,4,-5]
 # convert the -ve values to +ve
 
-
+newList6 = [-item if item < 0 else item for item in f6]
+print(newList6)
 
 #Q6
 # put the even items in a list
@@ -82,5 +83,5 @@ newList5 = [item * item for item in f6 if item % 2 == 0]
 print(newList5)
 
 #Q8 change 16 to 100
-newList5 = [item * item if item*item != 16 else 100 for item in f6 if item % 2 == 0]
+newList5 = [item*item if item*item != 16 else 100 for item in f6 if item % 2 == 0]
 print(newList5)
