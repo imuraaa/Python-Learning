@@ -85,3 +85,10 @@ print(newList5)
 #Q8 change 16 to 100
 newList5 = [item*item if item*item != 16 else 100 for item in f6 if item % 2 == 0]
 print(newList5)
+
+# test - change banana to N/A
+fruitsY = ["apple", "banana", "cherry", "orange", "kiwi"]
+fruitsX = []
+
+fruitX = [item if item != "banana" else "N/A" for item in fruitsY]
+print(fruitX)
